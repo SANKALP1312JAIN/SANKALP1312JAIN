@@ -57,7 +57,7 @@
     </td>
     <td width="50%" valign="top">
       <h4>💳 <a href="https://github.com/SANKALP1312JAIN/Payment-Gateway-Simulation-System">NexusPay — Payment Orchestrator</a></h4>
-      <p>Fault-tolerant payment gateway simulation with Redis idempotency locking, atomic state machines, BullMQ retries, and webhook delivery. <a href="https://payment-gateway-sankalp-jain.vercel.app/">Live Demo ↗</a></p>
+      <p>Fault-tolerant payment gateway simulation with Redis idempotency locking, atomic state machines, BullMQ retries, and webhook delivery. <a href="https://payment-gateway-simulation-system.vercel.app">Live Demo ↗</a></p>
       <p><code>Node.js</code> <code>Redis</code> <code>BullMQ</code> <code>MongoDB</code> <code>React</code></p>
     </td>
   </tr>
