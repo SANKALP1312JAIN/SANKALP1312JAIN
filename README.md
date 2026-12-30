@@ -38,7 +38,7 @@
 
 - 🏢 **Ex-SDE Intern @ Amazon** *(Logistics Platform Portal Team, Jun–Dec 2026)* — built Tier-1 permission-review workflows with event-driven audit trails, audience-targeted notifications across 3 production regions, and distributed API throttling across 12 APIs.
 - 🔬 **Ex-ML Intern @ Indian Oil Corporation Limited** *(Panipat Refinery, 2025)* — shipped a real-time Siamese Neural Network signature verification system (**87.9% accuracy**, **96.1% recall**, **95.7% ROC AUC**).
-- 🎓 Final-year **B.Tech CSE** student at **Delhi Technological University (DTU)** *(2023–2027 · CGPA: 8.44)*.
+- 🎓 Final-year **B.Tech CSE** student at **Delhi Technological University (DTU)** *(2023–2027 · CGPA: 8.5)*.
 - ⚔️ **Competitive Programming** — **LeetCode Knight** (`1872` max · `800+` solved), **Codeforces Specialist** (`1445` max), **2nd Runner-Up** at MATIKS Ideathon.
 - 🌐 Check out my case studies and live coding stats at **[sankalp-jain-portfolio.vercel.app](https://sankalp-jain-portfolio.vercel.app)**.
 
